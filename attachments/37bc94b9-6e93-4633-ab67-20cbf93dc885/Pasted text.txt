@@ -1,0 +1,42 @@
+Build and upgrade my Sea Monster Fishing & Social Media Aura game 100% automatically using BOTH my connected `blender` MCP tools and `Roblox_Studio` MCP tools together in the background. Do NOT ask me to manually click menus, drag files, or import anything by hand. Keep my existing base map in `Workspace.Map` safe without deleting or moving it.
+
+Execute every step below automatically:
+
+1. SCULPT 3D MODELS IN BLENDER (`blender` MCP):
+- Create 4 detailed, stylized 3D models in Blender with clean geometry, bevels, and separate articulated parts (moving jaws, fins, tentacles, eyes, and rod reels) so scripts can animate them smoothly:
+  a) `MythicAuraRod` (futuristic glowing fishing rod with energy rings)
+  b) `ReefSerpent` (shallow-zone sea serpent with articulated spine segments and fangs)
+  c) `AbyssalLeviathan` (deep-sea angler predator with glowing lure, oversized jaw, and dorsal fins)
+  d) `VoidKraken` (colossal boss kraken with articulated tentacles and glowing core)
+- Save/export all 4 models into `/Users/abdulwaasaykashif/Documents/My roblox game/Assets/`.
+
+2. AUTO-LOAD & RIG INTO ROBLOX STUDIO (`Roblox_Studio` MCP):
+- Automatically bring/generate those 3D models directly inside `ReplicatedStorage.Assets.Monsters` and `ReplicatedStorage.Assets.Rods` in my open Roblox Studio place using your `Roblox_Studio` MCP tools (combining Blender geometry/exports with Studio's native mesh/asset generation tools so everything appears live in-game without manual importing).
+- Rig all moving monster jaws, fins, and tentacles with `Motor6D` joints and apply glowing `Neon` accents, `SurfaceAppearance`, and PBR materials so nothing looks like flat plastic blocks.
+
+3. LIVING OCEAN & CINEMATIC LIGHTING:
+- Set `game.Lighting.Technology = Enum.Technology.Future` and add tuned `Atmosphere`, `Sky`, `BloomEffect`, `ColorCorrectionEffect`, and `SunRaysEffect`.
+- Add animated ocean waves, drifting underwater sunbeams, swaying kelp/seaweed, swimming ambient fish schools, and depth-based fog/bioluminescent particles (`ParticleEmitter`) that get darker and more intense the deeper the fishing line goes.
+
+4. SICK MUTATIONS & INSTAGRAM-LEVEL OP ANIMATIONS:
+- Build a `MutationSystem` in `ReplicatedStorage` that randomly applies rare visual mutations + giant size multipliers (`ScaleTo` up to 3x–4x) to caught sea monsters:
+  a) `Abyssal Void` (pitch-black/purple neon aura, swirling void particles, dark `Highlight`)
+  b) `Solar Gold` (shiny metallic gold finish, radiant sunbeam particles, golden trail)
+  c) `Cyber Glitch` (neon cyan holographic `Highlight`, crackling electric `Beam` arcs)
+  d) `Colossal Titan` (massive `ScaleTo` size with heavy camera shake when breaching)
+- Upgrade the **Cast Meter**: hitting **PERFECT** triggers a dramatic FOV zoom (`70` -> `55`), a glowing water-piercing `Trail` as the bobber rockets straight down to the player's max unlocked sea depth, and a sonic water splash shockwave.
+- Upgrade the **Monster Breach & Aura Clash**: play a smooth `Scriptable` camera cutscene (`TweenService`) as the monster bursts out of the ocean with splash particles and screen shake, followed by an **Aura vs. Aura Clash** energy beam tug-of-war. If Player Aura > Monster Aura, trigger an explosive finisher shockwave, victory pose, and coin payout.
+
+5. SICK AAA GAME UI, 3D-STYLED BUTTONS & CLEAN SCREEN MANAGEMENT:
+- **NO Flat One-Color UI or Boring Buttons:** Every button and panel in `StarterGui` MUST look like a top front-page simulator/anime game—build multi-layered buttons with:
+  - A dark 3D bottom lip/shadow frame underneath that compresses when clicked
+  - Rich multi-stop `UIGradient` fills (vibrant dual-tone colors, glossy top highlight sheen, and animated diagonal light-sweep shimmer)
+  - Thick `UIStroke` borders (thickness `3`–`4` with dark outer outlines + subtle inner glow)
+  - Custom icons/badges next to bold `FredokaOne` / `BuilderSans` text with `UIStroke` text outlines (never plain `SourceSans` or bare single-color rectangles)
+  - Bouncy `UIScale` spring tweens (`Enum.EasingStyle.Back`) on hover, press, and release with crisp UI sound effects.
+- **Clean Screen & Auto-Fading Text:** Never leave status messages, combo callouts, cast feedback ("PERFECT!"), or reward popups stuck permanently on the screen. Every notification and floating popup must smoothly tween in, hold briefly (1.5–2.5 seconds), and fade/shrink out and destroy itself automatically so the gameplay screen stays clean and uncluttered.
+- **AbyssGram Social Media Post Screen:** After beating a monster, slide open a sleek card showing a live rotating 3D `ViewportFrame` thumbnail of the exact mutated monster defeated, an animated viral ticker that counts up Views, Likes (`+1 Aura` per like), and Followers (`+5 Aura` per follower) with pop sounds, a sick glossy **Promote Post (Coins)** button, and a clean close button that hides the window completely when done.
+- **Rod & Depth Progression UI:** Build a stylized shop window where players buy stronger rods (equipping the actual 3D rod model to their character) and view unlocked sea depth zones (Sunlight -> Twilight -> Midnight -> Hadal Trench) based on their total Aura.
+
+6. SELF-TEST & AUTO-FIX:
+- Run Roblox Studio diagnostics / playtest checks via MCP and automatically fix any script errors or missing references before finishing.

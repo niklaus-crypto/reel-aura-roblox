@@ -1,0 +1,55 @@
+Dive.luau OK
+Codes.luau OK
+Save.luau OK
+Phone.luau OK
+Motion.luau OK
+Play.client.luau OK
+Rules.luau OK
+Atlas.luau OK
+Kit.luau OK
+Harbour.server.luau OK
+ReelAura.rbxl 294217 17456
+ReelAura.rbxlx 19116961 17456
+PASS • catch, storage, pod, income, post, upgrade, visitor isolation, sale, save roundtrip, code
+PASS • all 25 encounter outcomes, Aura and rod gates, prices, expiry, rare confirmations, swaps, roles, relics, sponsor, zero-like promotion and timeouts
+PASS • low Aura win earns a release draft without awarding the monster
+PASS • automatic depth respects both gates and explicit shallow target
+Peach Puff         4.94 3.02 3.33 
+Clover Claw        5.38 2.83 3.52 
+Kitewing           4.06 2.78 4.07 
+Pepper Sail        5.34 2.99 4.11 
+Sol Serpent        4.81 3.00 2.86 
+Boba Bell          3.79 2.97 3.27 
+Melon Maw          5.34 2.99 4.11 
+Maraca Crab        5.38 2.79 3.76 
+Petal Storm        4.06 2.78 4.07 
+Cindercoil         4.81 3.06 2.86 
+Moon Dumpling      4.94 3.38 3.33 
+Velvet Ink         4.18 3.33 3.80 
+Dusk Hammer        5.34 2.99 4.11 
+Opera Queen        5.38 3.11 3.52 
+Astral Veil        4.23 2.78 4.24 
+Snowcap            5.38 2.90 3.52 
+Narwhistle         5.40 2.99 4.11 
+Floe Ghost         4.35 2.78 4.07 
+Boreal Bell        4.33 3.31 3.27 
+Frost Regent       4.81 3.16 2.86 
+Lamp Loon          4.94 3.27 3.56 
+Wisp Kraken        3.84 3.23 3.70 
+Vault Jaw          5.34 2.99 4.11 
+Mourning Star      4.49 2.78 4.07 
+Eclipse Eel        4.81 3.31 2.68 
+Plots 5
+PASS • server entrypoint, two simulated players, preserved assignments, visitor denial, memory reconnect before and after sale
+PASS • 5 independent plots, sixth join refused, 4 floors, 32 occupied pods, slot 33 rejected and slot 32 restored
+PASS • simulated live save, lease exclusion, expiry, stale writer denial, outage and load
+PASS • 16 phone screens + callbacks at <Vector2(1440, 900)>
+PASS • 16 phone screens + callbacks at <Vector2(390, 844)>
+PASS • 16 phone screens + callbacks at <Vector2(844, 390)>
+PASS • 16 phone screens + callbacks at <Vector2(320, 568)>
+PASS • keyboard cast, reel, dodge, strike, display and post
+PASS • button cast, reel, dodge, strike, display and post
+PASS • cast shoulder pose, hook follow, levels 1–5, caught species, Aura, blocked early reel, camera and arm restore
+PASS • display from replicated pod anchor, distance culling, reload and removal
+PASS • six 3D HUD icons, tackle shop interaction and owner beacon
+PASS • script-free kit, 20 unique Creator Hub meshes, five galleries, five mascots and 40 tank lights

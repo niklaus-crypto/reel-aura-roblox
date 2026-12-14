@@ -1,0 +1,11 @@
+Workspace Camera, Harbour
+Harbour Beacon x2, Cay x17, Cloud x51, Coconut palm x7, Cumulus x69, Exchange, Hall of Fame, Jetty1, Jetty2, Jetty3, Jetty4, Jetty5, Moss x17, Plots, Promenade, Seafront, Start
+Plot1 Crown, Deck1, Flower x8, Marker, Paver x3, StudioExhibit
+ReplicatedStorage Assets, Atlas, Creatures, Dive, Icons, Kit, Motion, Phone, Rods, Score, Tide, Trench
+Icons Base, Fish, Gear, Phone, Pods, Sell
+ServerScriptService Codes, Harbour, Rules, Save
+ServerStorage Creator Hub credits, Crown, Deck1, Deck2, Upstage
+StarterGui AbyssHUD
+StarterPlayerScripts Play
+Lighting Glints, Reef rays, Sea air, Sea sky, Sunshine
+PASS XML round trip 53505 objects 17659 workspace parts 11 scripts 62 joints

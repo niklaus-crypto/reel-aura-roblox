@@ -1,0 +1,26 @@
+ID,Name,Water,Rarity,Tame Aura,Rod,Cash per minute,Sale Cash,Attack,Distinguishing feature
+1,The Gulping Void,Sunbell Bay,Common,0,Reed,30,75,Vacuum lunge,red lure
+2,Skeletal Leviathan,Sunbell Bay,Uncommon,0,Reed,60,150,Rib breach,horned skull
+3,The Bait,Sunbell Bay,Rare,5,Reed,120,300,Decoy snap,dangling decoy
+4,The Drifting Hangman,Sunbell Bay,Legendary,15,Reed,270,675,Stinger drop,trailing stingers
+5,The Carrier,Sunbell Bay,Mythic,35,Reed,600,1500,Brood swell,brood sacs
+6,Trench Stalker,Mango Shoals,Common,25,Drift,90,225,Skull pounce,stilt legs
+7,The Blood Kraken,Mango Shoals,Uncommon,25,Drift,180,450,Coil crush,red suckers
+8,The False Light,Mango Shoals,Rare,30,Drift,360,900,Flash rush,decoy lights
+9,Bone-Plated Reaper,Mango Shoals,Legendary,40,Drift,810,2025,Plate rush,bone armour
+10,The Sunken Amalgam,Mango Shoals,Mythic,60,Drift,1800,4500,Helmet dive,diving helmet
+11,The Weeping Siren,Iris Strait,Common,100,Current,240,600,Siren sweep,ragged fins
+12,Kelp Horror,Iris Strait,Uncommon,100,Current,480,1200,Kelp snare,toothed flower
+13,Flesh-Eater Isopod,Iris Strait,Rare,105,Current,960,2400,Mandible snap,armour bands
+14,The Phantom,Iris Strait,Legendary,115,Current,2160,5400,Ghost sweep,spectral wake
+15,Barnacle Behemoth,Iris Strait,Mythic,135,Current,4800,12000,Shell slam,barnacle shell
+16,Viperfish Goliath,Glacier Sound,Common,300,Tempest,630,1575,Viper dash,needle fangs
+17,The Swarm-Mind,Glacier Sound,Uncommon,300,Tempest,1260,3150,Swarm drop,watching eyes
+18,Depth Construct,Glacier Sound,Rare,305,Tempest,2520,6300,Pincer lock,submarine claws
+19,Coral Abomination,Glacier Sound,Legendary,315,Tempest,5670,14175,Reef smash,coral antlers
+20,Eye of the Abyss,Glacier Sound,Mythic,335,Tempest,12600,31500,Hypnotic dive,giant iris
+21,Abyssal Serpent,Midnight Rift,Common,750,Zenith,1650,4125,Coil breach,blue markings
+22,The Devourer Worm,Midnight Rift,Uncommon,750,Zenith,3300,8250,Tunnel breach,tooth spiral
+23,The Amorphous Blight,Midnight Rift,Rare,755,Zenith,6600,16500,Mass surge,shifting anatomy
+24,Shadow Shark,Midnight Rift,Legendary,765,Zenith,14850,37125,Shadow charge,scarred gills
+25,The Abyssal King,Midnight Rift,Mythic,785,Zenith,33000,82500,Royal breach,crown of bone

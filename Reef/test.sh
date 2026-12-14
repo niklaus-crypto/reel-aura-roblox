@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+lune run tests/compile
+lune run build
+for suite in loop balance models network persistence phone
+do
+    lune run "tests/$suite"
+done

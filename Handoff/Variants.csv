@@ -1,0 +1,631 @@
+ID,Species,Size,Mutation,Aura,Cash/min,Sale
+1,The Gulping Void,Standard,Plain,0,30,75
+1,The Gulping Void,Standard,Glacier,35,48,120
+1,The Gulping Void,Standard,Magma,55,57,143
+1,The Gulping Void,Standard,Venom,75,68,169
+1,The Gulping Void,Standard,Astral,110,81,203
+1,The Gulping Void,Standard,Solar,160,98,244
+1,The Gulping Void,Giant,Plain,25,41,101
+1,The Gulping Void,Giant,Glacier,60,65,162
+1,The Gulping Void,Giant,Magma,80,77,192
+1,The Gulping Void,Giant,Venom,100,91,228
+1,The Gulping Void,Giant,Astral,135,109,273
+1,The Gulping Void,Giant,Solar,185,132,329
+1,The Gulping Void,Colossal,Plain,70,56,139
+1,The Gulping Void,Colossal,Glacier,105,89,222
+1,The Gulping Void,Colossal,Magma,125,105,264
+1,The Gulping Void,Colossal,Venom,145,125,312
+1,The Gulping Void,Colossal,Astral,180,150,375
+1,The Gulping Void,Colossal,Solar,230,180,451
+2,Skeletal Leviathan,Standard,Plain,35,600,1500
+2,Skeletal Leviathan,Standard,Glacier,70,960,2400
+2,Skeletal Leviathan,Standard,Magma,90,1140,2850
+2,Skeletal Leviathan,Standard,Venom,110,1350,3375
+2,Skeletal Leviathan,Standard,Astral,145,1620,4050
+2,Skeletal Leviathan,Standard,Solar,195,1950,4875
+2,Skeletal Leviathan,Giant,Plain,60,810,2025
+2,Skeletal Leviathan,Giant,Glacier,95,1296,3240
+2,Skeletal Leviathan,Giant,Magma,115,1539,3848
+2,Skeletal Leviathan,Giant,Venom,135,1823,4556
+2,Skeletal Leviathan,Giant,Astral,170,2187,5468
+2,Skeletal Leviathan,Giant,Solar,220,2633,6581
+2,Skeletal Leviathan,Colossal,Plain,105,1110,2775
+2,Skeletal Leviathan,Colossal,Glacier,140,1776,4440
+2,Skeletal Leviathan,Colossal,Magma,160,2109,5273
+2,Skeletal Leviathan,Colossal,Venom,180,2498,6244
+2,Skeletal Leviathan,Colossal,Astral,215,2997,7493
+2,Skeletal Leviathan,Colossal,Solar,265,3608,9019
+3,The Bait,Standard,Plain,5,120,300
+3,The Bait,Standard,Glacier,40,192,480
+3,The Bait,Standard,Magma,60,228,570
+3,The Bait,Standard,Venom,80,270,675
+3,The Bait,Standard,Astral,115,324,810
+3,The Bait,Standard,Solar,165,390,975
+3,The Bait,Giant,Plain,30,162,405
+3,The Bait,Giant,Glacier,65,259,648
+3,The Bait,Giant,Magma,85,308,770
+3,The Bait,Giant,Venom,105,365,911
+3,The Bait,Giant,Astral,140,437,1094
+3,The Bait,Giant,Solar,190,527,1316
+3,The Bait,Colossal,Plain,75,222,555
+3,The Bait,Colossal,Glacier,110,355,888
+3,The Bait,Colossal,Magma,130,422,1055
+3,The Bait,Colossal,Venom,150,500,1249
+3,The Bait,Colossal,Astral,185,599,1499
+3,The Bait,Colossal,Solar,235,722,1804
+4,The Drifting Hangman,Standard,Plain,0,60,150
+4,The Drifting Hangman,Standard,Glacier,35,96,240
+4,The Drifting Hangman,Standard,Magma,55,114,285
+4,The Drifting Hangman,Standard,Venom,75,135,338
+4,The Drifting Hangman,Standard,Astral,110,162,405
+4,The Drifting Hangman,Standard,Solar,160,195,488
+4,The Drifting Hangman,Giant,Plain,25,81,203
+4,The Drifting Hangman,Giant,Glacier,60,130,324
+4,The Drifting Hangman,Giant,Magma,80,154,385
+4,The Drifting Hangman,Giant,Venom,100,182,456
+4,The Drifting Hangman,Giant,Astral,135,219,547
+4,The Drifting Hangman,Giant,Solar,185,263,658
+4,The Drifting Hangman,Colossal,Plain,70,111,278
+4,The Drifting Hangman,Colossal,Glacier,105,178,444
+4,The Drifting Hangman,Colossal,Magma,125,211,527
+4,The Drifting Hangman,Colossal,Venom,145,250,624
+4,The Drifting Hangman,Colossal,Astral,180,300,749
+4,The Drifting Hangman,Colossal,Solar,230,361,902
+5,The Carrier,Standard,Plain,15,270,675
+5,The Carrier,Standard,Glacier,50,432,1080
+5,The Carrier,Standard,Magma,70,513,1283
+5,The Carrier,Standard,Venom,90,608,1519
+5,The Carrier,Standard,Astral,125,729,1823
+5,The Carrier,Standard,Solar,175,878,2194
+5,The Carrier,Giant,Plain,40,365,911
+5,The Carrier,Giant,Glacier,75,583,1458
+5,The Carrier,Giant,Magma,95,693,1731
+5,The Carrier,Giant,Venom,115,820,2050
+5,The Carrier,Giant,Astral,150,984,2460
+5,The Carrier,Giant,Solar,200,1185,2962
+5,The Carrier,Colossal,Plain,85,500,1249
+5,The Carrier,Colossal,Glacier,120,799,1998
+5,The Carrier,Colossal,Magma,140,949,2373
+5,The Carrier,Colossal,Venom,160,1124,2810
+5,The Carrier,Colossal,Astral,195,1349,3372
+5,The Carrier,Colossal,Solar,245,1623,4058
+6,Trench Stalker,Standard,Plain,60,1800,4500
+6,Trench Stalker,Standard,Glacier,95,2880,7200
+6,Trench Stalker,Standard,Magma,115,3420,8550
+6,Trench Stalker,Standard,Venom,135,4050,10125
+6,Trench Stalker,Standard,Astral,170,4860,12150
+6,Trench Stalker,Standard,Solar,220,5850,14625
+6,Trench Stalker,Giant,Plain,85,2430,6075
+6,Trench Stalker,Giant,Glacier,120,3888,9720
+6,Trench Stalker,Giant,Magma,140,4617,11543
+6,Trench Stalker,Giant,Venom,160,5468,13669
+6,Trench Stalker,Giant,Astral,195,6561,16403
+6,Trench Stalker,Giant,Solar,245,7898,19744
+6,Trench Stalker,Colossal,Plain,130,3330,8325
+6,Trench Stalker,Colossal,Glacier,165,5328,13320
+6,Trench Stalker,Colossal,Magma,185,6327,15818
+6,Trench Stalker,Colossal,Venom,205,7493,18731
+6,Trench Stalker,Colossal,Astral,240,8991,22478
+6,Trench Stalker,Colossal,Solar,290,10823,27056
+7,The Blood Kraken,Standard,Plain,25,180,450
+7,The Blood Kraken,Standard,Glacier,60,288,720
+7,The Blood Kraken,Standard,Magma,80,342,855
+7,The Blood Kraken,Standard,Venom,100,405,1013
+7,The Blood Kraken,Standard,Astral,135,486,1215
+7,The Blood Kraken,Standard,Solar,185,585,1463
+7,The Blood Kraken,Giant,Plain,50,243,608
+7,The Blood Kraken,Giant,Glacier,85,389,972
+7,The Blood Kraken,Giant,Magma,105,462,1154
+7,The Blood Kraken,Giant,Venom,125,547,1367
+7,The Blood Kraken,Giant,Astral,160,656,1640
+7,The Blood Kraken,Giant,Solar,210,790,1974
+7,The Blood Kraken,Colossal,Plain,95,333,833
+7,The Blood Kraken,Colossal,Glacier,130,533,1332
+7,The Blood Kraken,Colossal,Magma,150,633,1582
+7,The Blood Kraken,Colossal,Venom,170,749,1873
+7,The Blood Kraken,Colossal,Astral,205,899,2248
+7,The Blood Kraken,Colossal,Solar,255,1082,2706
+8,The False Light,Standard,Plain,40,810,2025
+8,The False Light,Standard,Glacier,75,1296,3240
+8,The False Light,Standard,Magma,95,1539,3848
+8,The False Light,Standard,Venom,115,1823,4556
+8,The False Light,Standard,Astral,150,2187,5468
+8,The False Light,Standard,Solar,200,2633,6581
+8,The False Light,Giant,Plain,65,1094,2734
+8,The False Light,Giant,Glacier,100,1750,4374
+8,The False Light,Giant,Magma,120,2078,5194
+8,The False Light,Giant,Venom,140,2460,6151
+8,The False Light,Giant,Astral,175,2952,7381
+8,The False Light,Giant,Solar,225,3554,8885
+8,The False Light,Colossal,Plain,110,1499,3746
+8,The False Light,Colossal,Glacier,145,2398,5994
+8,The False Light,Colossal,Magma,165,2847,7118
+8,The False Light,Colossal,Venom,185,3372,8429
+8,The False Light,Colossal,Astral,220,4046,10115
+8,The False Light,Colossal,Solar,270,4870,12175
+9,Bone-Plated Reaper,Standard,Plain,30,360,900
+9,Bone-Plated Reaper,Standard,Glacier,65,576,1440
+9,Bone-Plated Reaper,Standard,Magma,85,684,1710
+9,Bone-Plated Reaper,Standard,Venom,105,810,2025
+9,Bone-Plated Reaper,Standard,Astral,140,972,2430
+9,Bone-Plated Reaper,Standard,Solar,190,1170,2925
+9,Bone-Plated Reaper,Giant,Plain,55,486,1215
+9,Bone-Plated Reaper,Giant,Glacier,90,778,1944
+9,Bone-Plated Reaper,Giant,Magma,110,923,2309
+9,Bone-Plated Reaper,Giant,Venom,130,1094,2734
+9,Bone-Plated Reaper,Giant,Astral,165,1312,3281
+9,Bone-Plated Reaper,Giant,Solar,215,1580,3949
+9,Bone-Plated Reaper,Colossal,Plain,100,666,1665
+9,Bone-Plated Reaper,Colossal,Glacier,135,1066,2664
+9,Bone-Plated Reaper,Colossal,Magma,155,1265,3164
+9,Bone-Plated Reaper,Colossal,Venom,175,1499,3746
+9,Bone-Plated Reaper,Colossal,Astral,210,1798,4496
+9,Bone-Plated Reaper,Colossal,Solar,260,2165,5411
+10,The Sunken Amalgam,Standard,Plain,25,90,225
+10,The Sunken Amalgam,Standard,Glacier,60,144,360
+10,The Sunken Amalgam,Standard,Magma,80,171,428
+10,The Sunken Amalgam,Standard,Venom,100,203,506
+10,The Sunken Amalgam,Standard,Astral,135,243,608
+10,The Sunken Amalgam,Standard,Solar,185,293,731
+10,The Sunken Amalgam,Giant,Plain,50,122,304
+10,The Sunken Amalgam,Giant,Glacier,85,194,486
+10,The Sunken Amalgam,Giant,Magma,105,231,577
+10,The Sunken Amalgam,Giant,Venom,125,273,683
+10,The Sunken Amalgam,Giant,Astral,160,328,820
+10,The Sunken Amalgam,Giant,Solar,210,395,987
+10,The Sunken Amalgam,Colossal,Plain,95,167,416
+10,The Sunken Amalgam,Colossal,Glacier,130,266,666
+10,The Sunken Amalgam,Colossal,Magma,150,316,791
+10,The Sunken Amalgam,Colossal,Venom,170,375,937
+10,The Sunken Amalgam,Colossal,Astral,205,450,1124
+10,The Sunken Amalgam,Colossal,Solar,255,541,1353
+11,The Weeping Siren,Standard,Plain,135,4800,12000
+11,The Weeping Siren,Standard,Glacier,170,7680,19200
+11,The Weeping Siren,Standard,Magma,190,9120,22800
+11,The Weeping Siren,Standard,Venom,210,10800,27000
+11,The Weeping Siren,Standard,Astral,245,12960,32400
+11,The Weeping Siren,Standard,Solar,295,15600,39000
+11,The Weeping Siren,Giant,Plain,160,6480,16200
+11,The Weeping Siren,Giant,Glacier,195,10368,25920
+11,The Weeping Siren,Giant,Magma,215,12312,30780
+11,The Weeping Siren,Giant,Venom,235,14580,36450
+11,The Weeping Siren,Giant,Astral,270,17496,43740
+11,The Weeping Siren,Giant,Solar,320,21060,52650
+11,The Weeping Siren,Colossal,Plain,205,8880,22200
+11,The Weeping Siren,Colossal,Glacier,240,14208,35520
+11,The Weeping Siren,Colossal,Magma,260,16872,42180
+11,The Weeping Siren,Colossal,Venom,280,19980,49950
+11,The Weeping Siren,Colossal,Astral,315,23976,59940
+11,The Weeping Siren,Colossal,Solar,365,28860,72150
+12,Kelp Horror,Standard,Plain,115,2160,5400
+12,Kelp Horror,Standard,Glacier,150,3456,8640
+12,Kelp Horror,Standard,Magma,170,4104,10260
+12,Kelp Horror,Standard,Venom,190,4860,12150
+12,Kelp Horror,Standard,Astral,225,5832,14580
+12,Kelp Horror,Standard,Solar,275,7020,17550
+12,Kelp Horror,Giant,Plain,140,2916,7290
+12,Kelp Horror,Giant,Glacier,175,4666,11664
+12,Kelp Horror,Giant,Magma,195,5540,13851
+12,Kelp Horror,Giant,Venom,215,6561,16403
+12,Kelp Horror,Giant,Astral,250,7873,19683
+12,Kelp Horror,Giant,Solar,300,9477,23693
+12,Kelp Horror,Colossal,Plain,185,3996,9990
+12,Kelp Horror,Colossal,Glacier,220,6394,15984
+12,Kelp Horror,Colossal,Magma,240,7592,18981
+12,Kelp Horror,Colossal,Venom,260,8991,22478
+12,Kelp Horror,Colossal,Astral,295,10789,26973
+12,Kelp Horror,Colossal,Solar,345,12987,32468
+13,Flesh-Eater Isopod,Standard,Plain,100,480,1200
+13,Flesh-Eater Isopod,Standard,Glacier,135,768,1920
+13,Flesh-Eater Isopod,Standard,Magma,155,912,2280
+13,Flesh-Eater Isopod,Standard,Venom,175,1080,2700
+13,Flesh-Eater Isopod,Standard,Astral,210,1296,3240
+13,Flesh-Eater Isopod,Standard,Solar,260,1560,3900
+13,Flesh-Eater Isopod,Giant,Plain,125,648,1620
+13,Flesh-Eater Isopod,Giant,Glacier,160,1037,2592
+13,Flesh-Eater Isopod,Giant,Magma,180,1231,3078
+13,Flesh-Eater Isopod,Giant,Venom,200,1458,3645
+13,Flesh-Eater Isopod,Giant,Astral,235,1750,4374
+13,Flesh-Eater Isopod,Giant,Solar,285,2106,5265
+13,Flesh-Eater Isopod,Colossal,Plain,170,888,2220
+13,Flesh-Eater Isopod,Colossal,Glacier,205,1421,3552
+13,Flesh-Eater Isopod,Colossal,Magma,225,1687,4218
+13,Flesh-Eater Isopod,Colossal,Venom,245,1998,4995
+13,Flesh-Eater Isopod,Colossal,Astral,280,2398,5994
+13,Flesh-Eater Isopod,Colossal,Solar,330,2886,7215
+14,The Phantom,Standard,Plain,105,960,2400
+14,The Phantom,Standard,Glacier,140,1536,3840
+14,The Phantom,Standard,Magma,160,1824,4560
+14,The Phantom,Standard,Venom,180,2160,5400
+14,The Phantom,Standard,Astral,215,2592,6480
+14,The Phantom,Standard,Solar,265,3120,7800
+14,The Phantom,Giant,Plain,130,1296,3240
+14,The Phantom,Giant,Glacier,165,2074,5184
+14,The Phantom,Giant,Magma,185,2462,6156
+14,The Phantom,Giant,Venom,205,2916,7290
+14,The Phantom,Giant,Astral,240,3499,8748
+14,The Phantom,Giant,Solar,290,4212,10530
+14,The Phantom,Colossal,Plain,175,1776,4440
+14,The Phantom,Colossal,Glacier,210,2842,7104
+14,The Phantom,Colossal,Magma,230,3374,8436
+14,The Phantom,Colossal,Venom,250,3996,9990
+14,The Phantom,Colossal,Astral,285,4795,11988
+14,The Phantom,Colossal,Solar,335,5772,14430
+15,Barnacle Behemoth,Standard,Plain,100,240,600
+15,Barnacle Behemoth,Standard,Glacier,135,384,960
+15,Barnacle Behemoth,Standard,Magma,155,456,1140
+15,Barnacle Behemoth,Standard,Venom,175,540,1350
+15,Barnacle Behemoth,Standard,Astral,210,648,1620
+15,Barnacle Behemoth,Standard,Solar,260,780,1950
+15,Barnacle Behemoth,Giant,Plain,125,324,810
+15,Barnacle Behemoth,Giant,Glacier,160,518,1296
+15,Barnacle Behemoth,Giant,Magma,180,616,1539
+15,Barnacle Behemoth,Giant,Venom,200,729,1823
+15,Barnacle Behemoth,Giant,Astral,235,875,2187
+15,Barnacle Behemoth,Giant,Solar,285,1053,2633
+15,Barnacle Behemoth,Colossal,Plain,170,444,1110
+15,Barnacle Behemoth,Colossal,Glacier,205,710,1776
+15,Barnacle Behemoth,Colossal,Magma,225,844,2109
+15,Barnacle Behemoth,Colossal,Venom,245,999,2498
+15,Barnacle Behemoth,Colossal,Astral,280,1199,2997
+15,Barnacle Behemoth,Colossal,Solar,330,1443,3608
+16,Viperfish Goliath,Standard,Plain,305,2520,6300
+16,Viperfish Goliath,Standard,Glacier,340,4032,10080
+16,Viperfish Goliath,Standard,Magma,360,4788,11970
+16,Viperfish Goliath,Standard,Venom,380,5670,14175
+16,Viperfish Goliath,Standard,Astral,415,6804,17010
+16,Viperfish Goliath,Standard,Solar,465,8190,20475
+16,Viperfish Goliath,Giant,Plain,330,3402,8505
+16,Viperfish Goliath,Giant,Glacier,365,5443,13608
+16,Viperfish Goliath,Giant,Magma,385,6464,16160
+16,Viperfish Goliath,Giant,Venom,405,7655,19136
+16,Viperfish Goliath,Giant,Astral,440,9185,22964
+16,Viperfish Goliath,Giant,Solar,490,11057,27641
+16,Viperfish Goliath,Colossal,Plain,375,4662,11655
+16,Viperfish Goliath,Colossal,Glacier,410,7459,18648
+16,Viperfish Goliath,Colossal,Magma,430,8858,22145
+16,Viperfish Goliath,Colossal,Venom,450,10490,26224
+16,Viperfish Goliath,Colossal,Astral,485,12587,31469
+16,Viperfish Goliath,Colossal,Solar,535,15152,37879
+17,The Swarm-Mind,Standard,Plain,315,5670,14175
+17,The Swarm-Mind,Standard,Glacier,350,9072,22680
+17,The Swarm-Mind,Standard,Magma,370,10773,26933
+17,The Swarm-Mind,Standard,Venom,390,12758,31894
+17,The Swarm-Mind,Standard,Astral,425,15309,38273
+17,The Swarm-Mind,Standard,Solar,475,18428,46069
+17,The Swarm-Mind,Giant,Plain,340,7655,19136
+17,The Swarm-Mind,Giant,Glacier,375,12247,30618
+17,The Swarm-Mind,Giant,Magma,395,14544,36359
+17,The Swarm-Mind,Giant,Venom,415,17223,43057
+17,The Swarm-Mind,Giant,Astral,450,20667,51668
+17,The Swarm-Mind,Giant,Solar,500,24877,62193
+17,The Swarm-Mind,Colossal,Plain,385,10490,26224
+17,The Swarm-Mind,Colossal,Glacier,420,16783,41958
+17,The Swarm-Mind,Colossal,Magma,440,19930,49825
+17,The Swarm-Mind,Colossal,Venom,460,23601,59003
+17,The Swarm-Mind,Colossal,Astral,495,28322,70804
+17,The Swarm-Mind,Colossal,Solar,545,34091,85227
+18,Depth Construct,Standard,Plain,300,630,1575
+18,Depth Construct,Standard,Glacier,335,1008,2520
+18,Depth Construct,Standard,Magma,355,1197,2993
+18,Depth Construct,Standard,Venom,375,1418,3544
+18,Depth Construct,Standard,Astral,410,1701,4253
+18,Depth Construct,Standard,Solar,460,2048,5119
+18,Depth Construct,Giant,Plain,325,851,2126
+18,Depth Construct,Giant,Glacier,360,1361,3402
+18,Depth Construct,Giant,Magma,380,1616,4040
+18,Depth Construct,Giant,Venom,400,1914,4784
+18,Depth Construct,Giant,Astral,435,2296,5741
+18,Depth Construct,Giant,Solar,485,2764,6910
+18,Depth Construct,Colossal,Plain,370,1166,2914
+18,Depth Construct,Colossal,Glacier,405,1865,4662
+18,Depth Construct,Colossal,Magma,425,2214,5536
+18,Depth Construct,Colossal,Venom,445,2622,6556
+18,Depth Construct,Colossal,Astral,480,3147,7867
+18,Depth Construct,Colossal,Solar,530,3788,9470
+19,Coral Abomination,Standard,Plain,335,12600,31500
+19,Coral Abomination,Standard,Glacier,370,20160,50400
+19,Coral Abomination,Standard,Magma,390,23940,59850
+19,Coral Abomination,Standard,Venom,410,28350,70875
+19,Coral Abomination,Standard,Astral,445,34020,85050
+19,Coral Abomination,Standard,Solar,495,40950,102375
+19,Coral Abomination,Giant,Plain,360,17010,42525
+19,Coral Abomination,Giant,Glacier,395,27216,68040
+19,Coral Abomination,Giant,Magma,415,32319,80798
+19,Coral Abomination,Giant,Venom,435,38273,95681
+19,Coral Abomination,Giant,Astral,470,45927,114818
+19,Coral Abomination,Giant,Solar,520,55283,138206
+19,Coral Abomination,Colossal,Plain,405,23310,58275
+19,Coral Abomination,Colossal,Glacier,440,37296,93240
+19,Coral Abomination,Colossal,Magma,460,44289,110723
+19,Coral Abomination,Colossal,Venom,480,52448,131119
+19,Coral Abomination,Colossal,Astral,515,62937,157343
+19,Coral Abomination,Colossal,Solar,565,75758,189394
+20,Eye of the Abyss,Standard,Plain,300,1260,3150
+20,Eye of the Abyss,Standard,Glacier,335,2016,5040
+20,Eye of the Abyss,Standard,Magma,355,2394,5985
+20,Eye of the Abyss,Standard,Venom,375,2835,7088
+20,Eye of the Abyss,Standard,Astral,410,3402,8505
+20,Eye of the Abyss,Standard,Solar,460,4095,10238
+20,Eye of the Abyss,Giant,Plain,325,1701,4253
+20,Eye of the Abyss,Giant,Glacier,360,2722,6804
+20,Eye of the Abyss,Giant,Magma,380,3232,8080
+20,Eye of the Abyss,Giant,Venom,400,3827,9568
+20,Eye of the Abyss,Giant,Astral,435,4593,11482
+20,Eye of the Abyss,Giant,Solar,485,5528,13821
+20,Eye of the Abyss,Colossal,Plain,370,2331,5828
+20,Eye of the Abyss,Colossal,Glacier,405,3730,9324
+20,Eye of the Abyss,Colossal,Magma,425,4429,11072
+20,Eye of the Abyss,Colossal,Venom,445,5245,13112
+20,Eye of the Abyss,Colossal,Astral,480,6294,15734
+20,Eye of the Abyss,Colossal,Solar,530,7576,18939
+21,Abyssal Serpent,Standard,Plain,750,3300,8250
+21,Abyssal Serpent,Standard,Glacier,785,5280,13200
+21,Abyssal Serpent,Standard,Magma,805,6270,15675
+21,Abyssal Serpent,Standard,Venom,825,7425,18563
+21,Abyssal Serpent,Standard,Astral,860,8910,22275
+21,Abyssal Serpent,Standard,Solar,910,10725,26813
+21,Abyssal Serpent,Giant,Plain,775,4455,11138
+21,Abyssal Serpent,Giant,Glacier,810,7128,17820
+21,Abyssal Serpent,Giant,Magma,830,8465,21161
+21,Abyssal Serpent,Giant,Venom,850,10024,25059
+21,Abyssal Serpent,Giant,Astral,885,12029,30071
+21,Abyssal Serpent,Giant,Solar,935,14479,36197
+21,Abyssal Serpent,Colossal,Plain,820,6105,15263
+21,Abyssal Serpent,Colossal,Glacier,855,9768,24420
+21,Abyssal Serpent,Colossal,Magma,875,11600,28999
+21,Abyssal Serpent,Colossal,Venom,895,13736,34341
+21,Abyssal Serpent,Colossal,Astral,930,16484,41209
+21,Abyssal Serpent,Colossal,Solar,980,19841,49603
+22,The Devourer Worm,Standard,Plain,755,6600,16500
+22,The Devourer Worm,Standard,Glacier,790,10560,26400
+22,The Devourer Worm,Standard,Magma,810,12540,31350
+22,The Devourer Worm,Standard,Venom,830,14850,37125
+22,The Devourer Worm,Standard,Astral,865,17820,44550
+22,The Devourer Worm,Standard,Solar,915,21450,53625
+22,The Devourer Worm,Giant,Plain,780,8910,22275
+22,The Devourer Worm,Giant,Glacier,815,14256,35640
+22,The Devourer Worm,Giant,Magma,835,16929,42323
+22,The Devourer Worm,Giant,Venom,855,20048,50119
+22,The Devourer Worm,Giant,Astral,890,24057,60143
+22,The Devourer Worm,Giant,Solar,940,28958,72394
+22,The Devourer Worm,Colossal,Plain,825,12210,30525
+22,The Devourer Worm,Colossal,Glacier,860,19536,48840
+22,The Devourer Worm,Colossal,Magma,880,23199,57998
+22,The Devourer Worm,Colossal,Venom,900,27473,68681
+22,The Devourer Worm,Colossal,Astral,935,32967,82418
+22,The Devourer Worm,Colossal,Solar,985,39683,99206
+23,The Amorphous Blight,Standard,Plain,765,14850,37125
+23,The Amorphous Blight,Standard,Glacier,800,23760,59400
+23,The Amorphous Blight,Standard,Magma,820,28215,70538
+23,The Amorphous Blight,Standard,Venom,840,33413,83531
+23,The Amorphous Blight,Standard,Astral,875,40095,100238
+23,The Amorphous Blight,Standard,Solar,925,48263,120656
+23,The Amorphous Blight,Giant,Plain,790,20048,50119
+23,The Amorphous Blight,Giant,Glacier,825,32076,80190
+23,The Amorphous Blight,Giant,Magma,845,38090,95226
+23,The Amorphous Blight,Giant,Venom,865,45107,112767
+23,The Amorphous Blight,Giant,Astral,900,54128,135321
+23,The Amorphous Blight,Giant,Solar,950,65154,162886
+23,The Amorphous Blight,Colossal,Plain,835,27473,68681
+23,The Amorphous Blight,Colossal,Glacier,870,43956,109890
+23,The Amorphous Blight,Colossal,Magma,890,52198,130494
+23,The Amorphous Blight,Colossal,Venom,910,61813,154533
+23,The Amorphous Blight,Colossal,Astral,945,74176,185439
+23,The Amorphous Blight,Colossal,Solar,995,89286,223214
+24,Shadow Shark,Standard,Plain,750,1650,4125
+24,Shadow Shark,Standard,Glacier,785,2640,6600
+24,Shadow Shark,Standard,Magma,805,3135,7838
+24,Shadow Shark,Standard,Venom,825,3713,9281
+24,Shadow Shark,Standard,Astral,860,4455,11138
+24,Shadow Shark,Standard,Solar,910,5363,13406
+24,Shadow Shark,Giant,Plain,775,2228,5569
+24,Shadow Shark,Giant,Glacier,810,3564,8910
+24,Shadow Shark,Giant,Magma,830,4232,10581
+24,Shadow Shark,Giant,Venom,850,5012,12530
+24,Shadow Shark,Giant,Astral,885,6014,15036
+24,Shadow Shark,Giant,Solar,935,7239,18098
+24,Shadow Shark,Colossal,Plain,820,3053,7631
+24,Shadow Shark,Colossal,Glacier,855,4884,12210
+24,Shadow Shark,Colossal,Magma,875,5800,14499
+24,Shadow Shark,Colossal,Venom,895,6868,17170
+24,Shadow Shark,Colossal,Astral,930,8242,20604
+24,Shadow Shark,Colossal,Solar,980,9921,24802
+25,The Abyssal King,Standard,Plain,785,33000,82500
+25,The Abyssal King,Standard,Glacier,820,52800,132000
+25,The Abyssal King,Standard,Magma,840,62700,156750
+25,The Abyssal King,Standard,Venom,860,74250,185625
+25,The Abyssal King,Standard,Astral,895,89100,222750
+25,The Abyssal King,Standard,Solar,945,107250,268125
+25,The Abyssal King,Giant,Plain,810,44550,111375
+25,The Abyssal King,Giant,Glacier,845,71280,178200
+25,The Abyssal King,Giant,Magma,865,84645,211613
+25,The Abyssal King,Giant,Venom,885,100238,250594
+25,The Abyssal King,Giant,Astral,920,120285,300713
+25,The Abyssal King,Giant,Solar,970,144788,361969
+25,The Abyssal King,Colossal,Plain,855,61050,152625
+25,The Abyssal King,Colossal,Glacier,890,97680,244200
+25,The Abyssal King,Colossal,Magma,910,115995,289988
+25,The Abyssal King,Colossal,Venom,930,137363,343406
+25,The Abyssal King,Colossal,Astral,965,164835,412088
+25,The Abyssal King,Colossal,Solar,1015,198413,496031
+26,The Drowned Pilgrim,Standard,Plain,105,1650,4125
+26,The Drowned Pilgrim,Standard,Glacier,140,2640,6600
+26,The Drowned Pilgrim,Standard,Magma,160,3135,7838
+26,The Drowned Pilgrim,Standard,Venom,180,3713,9281
+26,The Drowned Pilgrim,Standard,Astral,215,4455,11138
+26,The Drowned Pilgrim,Standard,Solar,265,5363,13406
+26,The Drowned Pilgrim,Giant,Plain,130,2228,5569
+26,The Drowned Pilgrim,Giant,Glacier,165,3564,8910
+26,The Drowned Pilgrim,Giant,Magma,185,4232,10581
+26,The Drowned Pilgrim,Giant,Venom,205,5012,12530
+26,The Drowned Pilgrim,Giant,Astral,240,6014,15036
+26,The Drowned Pilgrim,Giant,Solar,290,7239,18098
+26,The Drowned Pilgrim,Colossal,Plain,175,3053,7631
+26,The Drowned Pilgrim,Colossal,Glacier,210,4884,12210
+26,The Drowned Pilgrim,Colossal,Magma,230,5800,14499
+26,The Drowned Pilgrim,Colossal,Venom,250,6868,17170
+26,The Drowned Pilgrim,Colossal,Astral,285,8242,20604
+26,The Drowned Pilgrim,Colossal,Solar,335,9921,24802
+27,The Chasm Serpent,Standard,Plain,550,94500,236250
+27,The Chasm Serpent,Standard,Glacier,585,151200,378000
+27,The Chasm Serpent,Standard,Magma,605,179550,448875
+27,The Chasm Serpent,Standard,Venom,625,212625,531563
+27,The Chasm Serpent,Standard,Astral,660,255150,637875
+27,The Chasm Serpent,Standard,Solar,710,307125,767813
+27,The Chasm Serpent,Giant,Plain,575,127575,318938
+27,The Chasm Serpent,Giant,Glacier,610,204120,510300
+27,The Chasm Serpent,Giant,Magma,630,242393,605981
+27,The Chasm Serpent,Giant,Venom,650,287044,717609
+27,The Chasm Serpent,Giant,Astral,685,344453,861131
+27,The Chasm Serpent,Giant,Solar,735,414619,1036547
+27,The Chasm Serpent,Colossal,Plain,620,174825,437063
+27,The Chasm Serpent,Colossal,Glacier,655,279720,699300
+27,The Chasm Serpent,Colossal,Magma,675,332168,830419
+27,The Chasm Serpent,Colossal,Venom,695,393356,983391
+27,The Chasm Serpent,Colossal,Astral,730,472028,1180069
+27,The Chasm Serpent,Colossal,Solar,780,568181,1420453
+28,The String of Souls,Standard,Plain,205,13200,33000
+28,The String of Souls,Standard,Glacier,240,21120,52800
+28,The String of Souls,Standard,Magma,260,25080,62700
+28,The String of Souls,Standard,Venom,280,29700,74250
+28,The String of Souls,Standard,Astral,315,35640,89100
+28,The String of Souls,Standard,Solar,365,42900,107250
+28,The String of Souls,Giant,Plain,230,17820,44550
+28,The String of Souls,Giant,Glacier,265,28512,71280
+28,The String of Souls,Giant,Magma,285,33858,84645
+28,The String of Souls,Giant,Venom,305,40095,100238
+28,The String of Souls,Giant,Astral,340,48114,120285
+28,The String of Souls,Giant,Solar,390,57915,144788
+28,The String of Souls,Colossal,Plain,275,24420,61050
+28,The String of Souls,Colossal,Glacier,310,39072,97680
+28,The String of Souls,Colossal,Magma,330,46398,115995
+28,The String of Souls,Colossal,Venom,350,54945,137363
+28,The String of Souls,Colossal,Astral,385,65934,164835
+28,The String of Souls,Colossal,Solar,435,79365,198413
+29,The Broodmother,Standard,Plain,275,13500,33750
+29,The Broodmother,Standard,Glacier,310,21600,54000
+29,The Broodmother,Standard,Magma,330,25650,64125
+29,The Broodmother,Standard,Venom,350,30375,75938
+29,The Broodmother,Standard,Astral,385,36450,91125
+29,The Broodmother,Standard,Solar,435,43875,109688
+29,The Broodmother,Giant,Plain,300,18225,45563
+29,The Broodmother,Giant,Glacier,335,29160,72900
+29,The Broodmother,Giant,Magma,355,34628,86569
+29,The Broodmother,Giant,Venom,375,41006,102516
+29,The Broodmother,Giant,Astral,410,49208,123019
+29,The Broodmother,Giant,Solar,460,59231,148078
+29,The Broodmother,Colossal,Plain,345,24975,62438
+29,The Broodmother,Colossal,Glacier,380,39960,99900
+29,The Broodmother,Colossal,Magma,400,47453,118631
+29,The Broodmother,Colossal,Venom,420,56194,140484
+29,The Broodmother,Colossal,Astral,455,67433,168581
+29,The Broodmother,Colossal,Solar,505,81169,202922
+30,The Iron Maiden,Standard,Plain,130,4950,12375
+30,The Iron Maiden,Standard,Glacier,165,7920,19800
+30,The Iron Maiden,Standard,Magma,185,9405,23513
+30,The Iron Maiden,Standard,Venom,205,11138,27844
+30,The Iron Maiden,Standard,Astral,240,13365,33413
+30,The Iron Maiden,Standard,Solar,290,16088,40219
+30,The Iron Maiden,Giant,Plain,155,6683,16706
+30,The Iron Maiden,Giant,Glacier,190,10692,26730
+30,The Iron Maiden,Giant,Magma,210,12697,31742
+30,The Iron Maiden,Giant,Venom,230,15036,37589
+30,The Iron Maiden,Giant,Astral,265,18043,45107
+30,The Iron Maiden,Giant,Solar,315,21718,54295
+30,The Iron Maiden,Colossal,Plain,200,9158,22894
+30,The Iron Maiden,Colossal,Glacier,235,14652,36630
+30,The Iron Maiden,Colossal,Magma,255,17399,43498
+30,The Iron Maiden,Colossal,Venom,275,20604,51511
+30,The Iron Maiden,Colossal,Astral,310,24725,61813
+30,The Iron Maiden,Colossal,Solar,360,29762,74405
+31,The Reaping Shadow,Standard,Plain,350,36000,90000
+31,The Reaping Shadow,Standard,Glacier,385,57600,144000
+31,The Reaping Shadow,Standard,Magma,405,68400,171000
+31,The Reaping Shadow,Standard,Venom,425,81000,202500
+31,The Reaping Shadow,Standard,Astral,460,97200,243000
+31,The Reaping Shadow,Standard,Solar,510,117000,292500
+31,The Reaping Shadow,Giant,Plain,375,48600,121500
+31,The Reaping Shadow,Giant,Glacier,410,77760,194400
+31,The Reaping Shadow,Giant,Magma,430,92340,230850
+31,The Reaping Shadow,Giant,Venom,450,109350,273375
+31,The Reaping Shadow,Giant,Astral,485,131220,328050
+31,The Reaping Shadow,Giant,Solar,535,157950,394875
+31,The Reaping Shadow,Colossal,Plain,420,66600,166500
+31,The Reaping Shadow,Colossal,Glacier,455,106560,266400
+31,The Reaping Shadow,Colossal,Magma,475,126540,316350
+31,The Reaping Shadow,Colossal,Venom,495,149850,374625
+31,The Reaping Shadow,Colossal,Astral,530,179820,449550
+31,The Reaping Shadow,Colossal,Solar,580,216450,541125
+32,The False Reef,Standard,Plain,405,34650,86625
+32,The False Reef,Standard,Glacier,440,55440,138600
+32,The False Reef,Standard,Magma,460,65835,164588
+32,The False Reef,Standard,Venom,480,77963,194906
+32,The False Reef,Standard,Astral,515,93555,233888
+32,The False Reef,Standard,Solar,565,112613,281531
+32,The False Reef,Giant,Plain,430,46778,116944
+32,The False Reef,Giant,Glacier,465,74844,187110
+32,The False Reef,Giant,Magma,485,88877,222193
+32,The False Reef,Giant,Venom,505,105249,263123
+32,The False Reef,Giant,Astral,540,126299,315748
+32,The False Reef,Giant,Solar,590,152027,380067
+32,The False Reef,Colossal,Plain,475,64103,160256
+32,The False Reef,Colossal,Glacier,510,102564,256410
+32,The False Reef,Colossal,Magma,530,121795,304487
+32,The False Reef,Colossal,Venom,550,144231,360577
+32,The False Reef,Colossal,Astral,585,173077,432692
+32,The False Reef,Colossal,Solar,635,208333,520833
+33,The Void Goliath,Standard,Plain,855,90750,226875
+33,The Void Goliath,Standard,Glacier,890,145200,363000
+33,The Void Goliath,Standard,Magma,910,172425,431063
+33,The Void Goliath,Standard,Venom,930,204188,510469
+33,The Void Goliath,Standard,Astral,965,245025,612563
+33,The Void Goliath,Standard,Solar,1015,294938,737344
+33,The Void Goliath,Giant,Plain,880,122513,306281
+33,The Void Goliath,Giant,Glacier,915,196020,490050
+33,The Void Goliath,Giant,Magma,935,232774,581934
+33,The Void Goliath,Giant,Venom,955,275653,689133
+33,The Void Goliath,Giant,Astral,990,330784,826959
+33,The Void Goliath,Giant,Solar,1040,398166,995414
+33,The Void Goliath,Colossal,Plain,925,167888,419719
+33,The Void Goliath,Colossal,Glacier,960,268620,671550
+33,The Void Goliath,Colossal,Magma,980,318986,797466
+33,The Void Goliath,Colossal,Venom,1000,377747,944367
+33,The Void Goliath,Colossal,Astral,1035,453296,1133241
+33,The Void Goliath,Colossal,Solar,1085,545634,1364086
+34,The Bleeding Angler,Standard,Plain,250,4500,11250
+34,The Bleeding Angler,Standard,Glacier,285,7200,18000
+34,The Bleeding Angler,Standard,Magma,305,8550,21375
+34,The Bleeding Angler,Standard,Venom,325,10125,25313
+34,The Bleeding Angler,Standard,Astral,360,12150,30375
+34,The Bleeding Angler,Standard,Solar,410,14625,36563
+34,The Bleeding Angler,Giant,Plain,275,6075,15188
+34,The Bleeding Angler,Giant,Glacier,310,9720,24300
+34,The Bleeding Angler,Giant,Magma,330,11543,28856
+34,The Bleeding Angler,Giant,Venom,350,13669,34172
+34,The Bleeding Angler,Giant,Astral,385,16403,41006
+34,The Bleeding Angler,Giant,Solar,435,19744,49359
+34,The Bleeding Angler,Colossal,Plain,320,8325,20813
+34,The Bleeding Angler,Colossal,Glacier,355,13320,33300
+34,The Bleeding Angler,Colossal,Magma,375,15818,39544
+34,The Bleeding Angler,Colossal,Venom,395,18731,46828
+34,The Bleeding Angler,Colossal,Astral,430,22478,56194
+34,The Bleeding Angler,Colossal,Solar,480,27056,67641
+35,The Abyssal Deceiver,Standard,Plain,1000,247500,618750
+35,The Abyssal Deceiver,Standard,Glacier,1035,396000,990000
+35,The Abyssal Deceiver,Standard,Magma,1055,470250,1175625
+35,The Abyssal Deceiver,Standard,Venom,1075,556875,1392188
+35,The Abyssal Deceiver,Standard,Astral,1110,668250,1670625
+35,The Abyssal Deceiver,Standard,Solar,1160,804375,2010938
+35,The Abyssal Deceiver,Giant,Plain,1025,334125,835313
+35,The Abyssal Deceiver,Giant,Glacier,1060,534600,1336500
+35,The Abyssal Deceiver,Giant,Magma,1080,634838,1587094
+35,The Abyssal Deceiver,Giant,Venom,1100,751781,1879453
+35,The Abyssal Deceiver,Giant,Astral,1135,902138,2255344
+35,The Abyssal Deceiver,Giant,Solar,1185,1085906,2714766
+35,The Abyssal Deceiver,Colossal,Plain,1070,457875,1144688
+35,The Abyssal Deceiver,Colossal,Glacier,1105,732600,1831500
+35,The Abyssal Deceiver,Colossal,Magma,1125,869963,2174906
+35,The Abyssal Deceiver,Colossal,Venom,1145,1030219,2575547
+35,The Abyssal Deceiver,Colossal,Astral,1180,1236263,3090656
+35,The Abyssal Deceiver,Colossal,Solar,1230,1488094,3720234

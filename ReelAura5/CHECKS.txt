@@ -1,0 +1,66 @@
+Dive.luau OK
+Codes.luau OK
+Save.luau OK
+Phone.luau OK
+Motion.luau OK
+Play.client.luau OK
+Rules.luau OK
+Atlas.luau OK
+Kit.luau OK
+Harbour.server.luau OK
+ReelAura.rbxl 617386 38166
+ReelAura.rbxlx 40874789 38166
+PASS • editable 5 by 5 Studio catalogue, 25 models and no scripts
+PASS • catch, storage, pod, income, post, upgrade, visitor isolation, sale, save roundtrip, code
+PASS • all 25 encounter outcomes, Aura and rod gates, prices, expiry, rare confirmations, swaps, roles, relics, sponsor, zero-like promotion and timeouts
+PASS • low Aura win earns a release draft without awarding the monster
+PASS • automatic depth respects both gates and explicit shallow target
+The Gulping Void   5.08 3.20 3.58 
+Skeletal Leviathan 4.55 3.06 2.59 
+The Bait           5.20 2.99 3.43 
+The Drifting Hangman 4.07 3.09 2.94 
+The Carrier        4.66 3.10 3.00 
+Trench Stalker     5.18 2.81 3.55 
+The Blood Kraken   4.44 2.77 4.04 
+The False Light    3.61 3.17 3.18 
+Bone-Plated Reaper 5.08 2.69 2.79 
+The Sunken Amalgam 4.29 3.06 3.75 
+The Weeping Siren  4.03 2.42 3.98 
+Kelp Horror        3.24 2.92 1.53 
+Flesh-Eater Isopod 4.72 2.26 4.06 
+The Phantom        4.36 2.57 4.08 
+Barnacle Behemoth  4.23 3.24 3.94 
+Viperfish Goliath  5.07 2.97 2.88 
+The Swarm-Mind     3.13 2.92 2.32 
+Depth Construct    5.03 2.92 3.83 
+Coral Abomination  4.07 3.30 3.08 
+Eye of the Abyss   3.39 2.93 1.54 
+Abyssal Serpent    5.12 2.41 2.53 
+The Devourer Worm  5.12 2.38 4.07 
+The Amorphous Blight 4.46 3.07 3.19 
+Shadow Shark       5.05 2.72 2.76 
+The Abyssal King   3.37 3.22 3.27 
+PASS • 25 distinct models ignoring colour, matching standalone library, 64 aquarium poses and 21 attack poses each
+Plots 5
+PASS • server entrypoint, two simulated players, preserved assignments, visitor denial, memory reconnect before and after sale
+PASS • 5 independent plots, sixth join refused, 4 floors, 32 occupied pods, slot 33 rejected and slot 32 restored
+PASS • simulated live save, lease exclusion, expiry, stale writer denial, outage and load
+PASS • 16 phone screens + callbacks at <Vector2(1440, 900)>
+PASS • 16 phone screens + callbacks at <Vector2(390, 844)>
+PASS • 16 phone screens + callbacks at <Vector2(844, 390)>
+PASS • 16 phone screens + callbacks at <Vector2(320, 568)>
+PASS • keyboard and UI cast, reel, dodge, strike, display, income, post, floor, confirmed sale and profile reload
+PASS • touch buttons cast, reel, dodge, strike, display, income, post, floor, confirmed sale and profile reload
+PASS • isolated canyon sets, lens, silhouette, splash, manual and automatic victory exits
+PASS • cast shoulder pose, hook follow, levels 1–5, caught species, Aura, blocked early reel, camera and arm restore
+PASS • low Aura release camera, no award or confetti, postable draft and waterfall motion
+PASS • display from replicated pod anchor, distance culling, reload and removal
+PASS • six 3D HUD icons, tackle shop interaction and owner beacon
+PASS • script-free kit, 20 unique Creator Hub meshes, five galleries, five mascots and 40 tank lights
+PASS • 5 colour sets, 5 removable gardens, 5 waterfalls, native studded wall and path faces, both deck templates
+PASS • separate CameraTest.rbxl, Studio-only five-level The Abyssal King cast, normal first catch outside Studio
+PASS • ReelAura.rbxl scripts 10 parts including templates 25025 studded back faces 3828 raised checks 3050
+PASS • CameraTest.rbxl scripts 10 parts including templates 25025 studded back faces 3828 raised checks 3050
+PASS • ReelAura.rbxlx scripts 10 parts including templates 25025 studded back faces 3828 raised checks 3050
+PASS • Aquarium.rbxm script-free preview with 8 monsters
+PASS • Tower.rbxm script-free preview with 32 monsters

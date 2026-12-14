@@ -1,0 +1,48 @@
+Codes.luau OK
+Save.luau OK
+Phone.luau OK
+Motion.luau OK
+Play.client.luau OK
+Rules.luau OK
+Atlas.luau OK
+Kit.luau OK
+Harbour.server.luau OK
+ReelAura.rbxl 74103 6547
+ReelAura.rbxlx 6125154 6547
+PASS • catch, storage, pod, income, post, upgrade, visitor isolation, sale, save roundtrip, code
+PASS • all 25 encounter outcomes, Aura and rod gates, prices, expiry, rare confirmations, swaps, roles, relics, sponsor, zero-like promotion and timeouts
+PASS • low Aura win earns a release draft without awarding the monster
+Peach Puff         4.11 2.90 3.35 
+Clover Claw        5.06 2.95 4.24 
+Kitewing           4.35 3.05 4.39 
+Pepper Sail        4.77 2.89 2.90 
+Sol Serpent        4.82 2.93 2.51 
+Boba Bell          3.45 3.29 3.48 
+Melon Maw          4.77 2.89 2.90 
+Maraca Crab        5.06 2.95 4.24 
+Petal Storm        4.35 3.05 4.39 
+Cindercoil         4.82 2.79 2.51 
+Moon Dumpling      4.11 3.24 3.35 
+Velvet Ink         3.45 3.29 3.86 
+Dusk Hammer        4.77 2.89 3.63 
+Opera Queen        5.06 2.95 4.29 
+Astral Veil        4.35 3.05 4.39 
+Snowcap            5.06 2.95 4.24 
+Narwhistle         5.17 2.89 2.90 
+Floe Ghost         4.37 3.05 4.39 
+Boreal Bell        4.46 3.29 3.48 
+Frost Regent       4.82 3.33 2.51 
+Lamp Loon          4.11 3.32 3.35 
+Wisp Kraken        3.43 3.14 3.46 
+Vault Jaw          4.77 2.89 2.90 
+Mourning Star      4.48 3.05 4.39 
+Eclipse Eel        4.82 3.18 2.51 
+Plots 8
+PASS • server entrypoint, two simulated players, preserved assignments, visitor denial, memory reconnect before and after sale
+PASS • simulated live save, lease exclusion, expiry, stale writer denial, outage and load
+PASS • 16 phone screens + callbacks at <Vector2(1440, 900)>
+PASS • 16 phone screens + callbacks at <Vector2(390, 844)>
+PASS • 16 phone screens + callbacks at <Vector2(844, 390)>
+PASS • 16 phone screens + callbacks at <Vector2(320, 568)>
+PASS • keyboard cast, reel, dodge, strike, display and post
+PASS • button cast, reel, dodge, strike, display and post
